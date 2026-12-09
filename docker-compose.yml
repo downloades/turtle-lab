@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  turtle-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: turtle-lab-server
+    restart: always
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./turtle_lab.db:/app/turtle_lab.db
+      - ./uploads:/app/uploads
+    environment:
+      - APP_ENV=production
+      - HOST=0.0.0.0
+      - PORT=8000

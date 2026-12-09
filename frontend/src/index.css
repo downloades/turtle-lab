@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    min-width: 320px;
+    letter-spacing: -0.02em;
+  }
+  body {
+    background-color: #0b0f19;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", Roboto, "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+    min-width: 320px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: auto;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+  }
+  code, pre, kbd, samp, .font-mono, [class*="font-mono"] {
+    letter-spacing: 0 !important;
+  }
+}
+
+/* Custom crisp scrollbars for all devices */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Monaco Typo & Diff Highlighter Styles */
+.monaco-typo-line-highlight {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border-left: 3px solid #f59e0b !important;
+}
+
+.monaco-typo-char-highlight {
+  text-decoration: underline wavy #ef4444 !important;
+  background-color: rgba(239, 68, 68, 0.35) !important;
+  border-radius: 2px;
+}
+
+/* Strict copy & drag prevention */
+.select-none, .unselectable {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none !important;
+}
+
+/* Print suppression: Hide student interface on print/PDF export */
+@media print {
+  body {
+    display: none !important;
+  }
+}
+
+/* GUI Mode 6:4 Desktop Layout Split */
+@media (min-width: 1024px) {
+  .gui-panel-editor {
+    flex: 6 1 0% !important;
+  }
+  .gui-panel-canvas {
+    flex: 4 1 0% !important;
+  }
+}
+

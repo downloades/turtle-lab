@@ -1,0 +1,52 @@
+# Environment & Secrets
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite3
+*.sqlite3-*
+turtle_lab.db*
+backend/turtle_lab.db*
+
+# Uploads & Media
+uploads/
+!uploads/.gitkeep
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build & misc
+.venv/
+build/
+dist/
+*.egg-info/
+.cache/
+*.pem
+*.key

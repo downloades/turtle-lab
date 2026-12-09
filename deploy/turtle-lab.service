@@ -1,0 +1,24 @@
+[Unit]
+Description=Turtle Lab FastAPI Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/var/www/turtle-lab
+Environment="PATH=/var/www/turtle-lab/venv/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="APP_ENV=production"
+Environment="DATABASE_URL=sqlite+aiosqlite:///./turtle_lab.db"
+Environment="SECRET_KEY=change-this-to-a-secure-random-secret-in-production-2026"
+Environment="COOKIE_SECURE=true"
+Environment="UPLOAD_DIR=/var/www/turtle-lab/uploads"
+ExecStart=/var/www/turtle-lab/venv/bin/uvicorn backend.app.main:app --host 127.0.0.1 --port 8012 --workers 2
+
+Restart=always
+RestartSec=5s
+
+# Resource limits suitable for school lab server
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
