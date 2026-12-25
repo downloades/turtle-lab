@@ -8,7 +8,8 @@
 
 ## 🇺🇸 English Documentation
 
-> **Language Notice:** This platform—including the student/teacher web UI, built-in Python/Turtle lessons, beginner-friendly error diagnostics, and operation manuals—is **built natively in Korean** for Korean classroom environments.
+> - **Language:** This system—including the web UI, Python/Turtle lessons, error diagnostics, and teacher manuals—was built natively in Korean.
+> - **Development:** This system was built with Google Antigravity.
 
 Turtle Lab (branded in-app as **Python Lab**) runs Python code inside a client-side browser sandbox (**Skulpt**), keeping server CPU load near **0%** even when dozens of students execute heavy graphics code simultaneously. It provides smart canvas-aware tab-switch detection, real-time teacher/admin tab-close live feeds, unsaved-work data-loss guards, 3-layer anti-cheat (external copy/paste blocking), 0ms live student code synchronization, 2-stage slide sync (Google Slides & PowerPoint), source-protected document streaming, comment-aware AST/token grading, reference-solution comparison, a 6.5:3.5 CLI readability split view, 1.2x FHD-optimized UI modals, and strict SuperAdmin/Teacher role separation.
 
@@ -227,7 +228,8 @@ npm run build
 
 ## 🇰🇷 한국어 문서
 
-> **언어 안내:** 이 시스템은 대한민국 학교 정보 수업 및 코딩 교육 환경에 맞추어 **웹 UI, 기본 Python/Turtle 실습 커리큘럼, 초보자용 문법 오류 진단, 교사용 운영 매뉴얼까지 모두 한국어로 제작**되었습니다.
+> - **제작 언어:** 이 시스템은 웹 UI, Python/Turtle 실습 커리큘럼, 문법 오류 진단, 교사용 운영 매뉴얼까지 모두 한국어로 제작되었습니다.
+> - **개발:** 이 시스템은 Google Antigravity로 개발되었습니다.
 
 > **교실 내 35명 이상의 학생이 동시 접속하여 실습하는 고성능 Python & Turtle 인터랙티브 코딩 교육 플랫폼**
 
